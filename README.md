@@ -232,4 +232,4 @@ including how to test a local checkout inside Antigravity.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`)
